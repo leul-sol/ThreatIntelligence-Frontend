@@ -1,0 +1,101 @@
+/* App overrides (sidebar, etc.) */
+
+/* Sidebar brand logo (logo.png) */
+.nxl-navigation .b-brand .b-brand-logo {
+  flex-shrink: 0;
+  object-fit: contain;
+  width: 32px;
+  height: 32px;
+}
+.minimenu .b-brand .b-brand-logo {
+  width: 28px;
+  height: 28px;
+}
+
+/* Sidebar brand: slightly larger "Threat Intelligence" text */
+.nxl-navigation .b-brand .logo.logo-lg {
+  font-size: 1.2rem;
+}
+
+/* Login page logo */
+.auth-logo {
+  max-height: 56px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Sidebar: more right padding so dropdown chevrons aren't flush with the border */
+.nxl-navigation .navbar-content .nxl-hasmenu > .nxl-link {
+  padding-right: 24px;
+}
+
+.nxl-navigation .navbar-content .nxl-arrow {
+  margin-right: 4px;
+}
+
+/* User management modals: dialog above backdrop so Close/Cancel is clickable; no blur */
+.modal.show {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+.modal.show .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background-color: rgba(0, 0, 0, 0.5);
+  filter: none;
+}
+.modal.show .modal-dialog {
+  position: relative;
+  z-index: 1051;
+  margin: 0;
+}
+/* User management modals: ~1.5x wider (default ~500px → 750px max) */
+.modal.show .modal-dialog.modal-lg {
+  max-width: 750px;
+  width: 90%;
+}
+
+/* Raw posts — search and per-page */
+.raw-posts-search {
+  width: 220px;
+}
+
+/* Raw posts table — minimize Source ID column */
+.raw-posts-col-source-id {
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.raw-posts-per-page {
+  width: 4.5rem;
+}
+
+.scraping-raw-data-pre {
+  max-height: 280px;
+  overflow: auto;
+}
+
+/* Raw data column in table: text only */
+.raw-data-cell {
+  max-width: 360px;
+  vertical-align: top;
+}
+.scraping-raw-text {
+  display: block;
+  font-size: 0.875rem;
+  max-height: 120px;
+  overflow: auto;
+  padding: 0.35rem 0;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.scraping-raw-modal {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.scraping-raw-modal .modal-body pre {
+  max-height: 70vh;
+}
